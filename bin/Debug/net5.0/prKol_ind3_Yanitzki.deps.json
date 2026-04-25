@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "prKol_ind3_Yanitzki/1.0.0": {
+        "runtime": {
+          "prKol_ind3_Yanitzki.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prKol_ind3_Yanitzki/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.AssemblyInfoInputs.cache
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.AssemblyInfo.cs
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.csproj.CoreCompileInputs.cache
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\prKol_ind3_Yanitzki.exe
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\prKol_ind3_Yanitzki.deps.json
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\prKol_ind3_Yanitzki.runtimeconfig.json
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\prKol_ind3_Yanitzki.runtimeconfig.dev.json
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\prKol_ind3_Yanitzki.dll
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\ref\prKol_ind3_Yanitzki.dll
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\bin\Debug\net5.0\prKol_ind3_Yanitzki.pdb
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.dll
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\ref\prKol_ind3_Yanitzki.dll
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.pdb
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.genruntimeconfig.cache
+C:\Users\305-6\Desktop\Yanitzki\prKol_ind3_Yanitzki\obj\Debug\net5.0\prKol_ind3_Yanitzki.csproj.AssemblyReference.cache
